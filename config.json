@@ -1,0 +1,15 @@
+{
+  "network": {
+    "max_concurrent_episodes": 4,
+    "hls_concurrency": 16,
+    "connect_timeout_seconds": 30,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "system": {
+    "buffer_size_kb": 256,
+    "max_segment_ram_mb": 64,
+    "chunks_per_file": 4,
+    "allow_skip_segments": true,
+    "pipeline_interval_ms": 50
+  }
+}
